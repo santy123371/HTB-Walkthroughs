@@ -12,12 +12,12 @@
 <body>
   <!-- Navbar -->
   <header>
-    <nav class="navbar">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
       <span class="logo">HTB Writeups</span>
       <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="responder.html">Responder</a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </nav>
   </header>
@@ -25,7 +25,8 @@
   <!-- Hero -->
   <section class="hero">
     <h1>Hack The Box — Walkthroughs</h1>
-    <p class="subtitle">Detailed walkthroughs of retired HTB machines</p>
+    <p class="subtitle">Step-by-step exploitation guides for retired HTB machines</p>
+    <span class="hero-badge">First machine: Responder</span>
   </section>
 
   <!-- Main Content -->
@@ -35,18 +36,28 @@
       <article class="machine-card">
         <h2 class="machine-name">Responder</h2>
         <div class="badges">
-          <span class="os-badge windows">🪟 Windows</span>
+          <span class="os-badge windows">Windows</span>
           <span class="difficulty very-easy">Very Easy</span>
         </div>
-        <p class="machine-desc">LFI to RCE via UNC path injection on a Windows target</p>
-        <a href="responder.html" class="read-link">Read Walkthrough &rarr;</a>
+        <p class="machine-desc">LFI to RCE via UNC path injection on a Windows target. Exploit a PHP include() vulnerability through SMB relay.</p>
+        <a href="responder.html" class="read-link">Read Walkthrough →</a>
+      </article>
+
+      <!-- Next machine placeholder -->
+      <article class="machine-card" style="opacity: 0.4; border-style: dashed;">
+        <h2 class="machine-name" style="color: var(--text-secondary);">Next Machine</h2>
+        <div class="badges">
+          <span class="os-badge" style="border-color: var(--border-light); color: var(--text-secondary);">TBD</span>
+          <span class="difficulty" style="border-color: var(--border-light); color: var(--text-secondary);">—</span>
+        </div>
+        <p class="machine-desc">Coming soon — another HTB machine walkthrough.</p>
       </article>
     </section>
   </main>
 
   <!-- Footer -->
   <footer>
-    <p>&copy; 2026 &mdash; HTB Writeups. Built with vanilla HTML + CSS.</p>
+    <p>&copy; 2026 HTB Writeups. Built with vanilla HTML &amp; CSS.</p>
   </footer>
 </body>
 </html>
